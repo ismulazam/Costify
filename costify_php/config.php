@@ -1,11 +1,11 @@
 <?php
 declare(strict_types=1);
 date_default_timezone_set('Asia/Makassar');
-const DB_HOST = 'mysql-1a53d81c-mismullazam-1.h.aivencloud.com';
-const DB_PORT = '10292';
-const DB_NAME = 'defaultdb';
-const DB_USER = 'avnadmin';
-const DB_PASS = 'AVNS_IUafDqXMiwWyaCVUq3y';
+const DB_HOST = 'sqlXXX.infinityfree.com'; // Ganti dengan MySQL Hostname InfinityFree
+const DB_PORT = '3306';
+const DB_NAME = 'if0_43670456_costify';    // Ganti dengan MySQL Database Name InfinityFree
+const DB_USER = 'if0_43670456';            // Ganti dengan MySQL Username InfinityFree
+const DB_PASS = 'PASSWORD_HOSTING_KAMU';   // Ganti dengan Password akun InfinityFree
 const APP_NAME = 'Costify';
 
 function db(): PDO {
