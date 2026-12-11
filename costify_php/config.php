@@ -1,17 +1,18 @@
 <?php
 declare(strict_types=1);
 date_default_timezone_set('Asia/Makassar');
-const DB_HOST = '127.0.0.1';
-const DB_NAME = 'costify';
-const DB_USER = 'root';
-const DB_PASS = '';
+const DB_HOST = 'mysql-1a53d81c-mismullazam-1.h.aivencloud.com';
+const DB_PORT = '10292';
+const DB_NAME = 'defaultdb';
+const DB_USER = 'avnadmin';
+const DB_PASS = 'AVNS_IUafDqXMiwWyaCVUq3y';
 const APP_NAME = 'Costify';
 
 function db(): PDO {
     static $pdo = null;
     if ($pdo === null) {
         $pdo = new PDO(
-            'mysql:host='.DB_HOST.';dbname='.DB_NAME.';charset=utf8mb4',
+            'mysql:host='.DB_HOST.';port='.DB_PORT.';dbname='.DB_NAME.';charset=utf8mb4',
             DB_USER, DB_PASS,
             [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
              PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
